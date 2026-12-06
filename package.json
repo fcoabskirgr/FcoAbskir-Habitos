@@ -1,0 +1,19 @@
+{
+  "name": "fcoabskir-habitos",
+  "version": "0.2.0",
+  "private": true,
+  "description": "fcoabskir - Hábitos: app personal de hábitos basada en Hábitos Atómicos. PWA para iPhone con datos locales.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --serve",
+    "icons": "node scripts/icons.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0"
+  }
+}
